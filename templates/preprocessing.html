@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preprocessing</title>
+</head>
+
+<body>
+
+    <!-- CONTAINER -->
+    <table border="1" width="100%" cellspacing="0" cellpadding="0">
+
+        <!-- HEADER -->
+        <tr bgcolor="black">
+            <td colspan="2" align="center" height="70">
+
+                <font color="white">
+                    <h2>
+                        ANALISIS SENTIMEN ULASAN PENGGUNA APLIKASI FLOQ MENGGUNAKAN ALGORITMA
+                        <br>
+                        SUPPORT VECTOR MACHINE (SVM)
+                    </h2>
+                </font>
+
+            </td>
+        </tr>
+
+        <!-- CONTENT -->
+        <tr>
+
+            <!-- SIDEBAR -->
+            <td width="18%" valign="top">
+
+                <table border="0" width="100%" cellpadding="15" cellspacing="15">
+
+                    <tr>
+                        <td align="center" border="1">
+                            <table border="1" width="100%" cellpadding="10">
+                                <tr>
+                                    <td align="center">
+                                        <h2>Upload Dataset</h2>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center">
+                            <table border="1" width="100%" cellpadding="10">
+                                <tr>
+                                    <td align="center">
+                                        <h2>Preprocessing</h2>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center">
+                            <table border="1" width="100%" cellpadding="10">
+                                <tr>
+                                    <td align="center">
+                                        <h2>Training Data</h2>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center">
+                            <table border="1" width="100%" cellpadding="10">
+                                <tr>
+                                    <td align="center">
+                                        <h2>Validation Data</h2>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td align="center">
+                            <table border="1" width="100%" cellpadding="10">
+                                <tr>
+                                    <td align="center">
+                                        <h2>Testing Data</h2>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+
+                </table>
+
+            </td>
+
+            <!-- MAIN CONTENT -->
+            <td valign="top">
+
+                <table border="0" width="100%" cellpadding="10">
+
+                    <!-- TITLE -->
+                    <tr>
+                        <td colspan="3">
+                            <h1>Preprocessing</h1>
+                            <hr>
+                        </td>
+                    </tr>
+
+                    <!-- PERSENTASE -->
+                    <tr>
+                        <td colspan="3">
+
+                            <font size="5">
+                                Persentase data training, validation, testing:
+                            </font>
+
+                            <select>
+                                <option>70:15:15</option>
+                                <option>80:10:10</option>
+                                <option>60:20:20</option>
+                            </select>
+
+                        </td>
+                    </tr>
+
+                    <!-- CONTENT -->
+                    <tr>
+
+                        <!-- BUTTON PREPROCESS -->
+                        <td width="28%" valign="top">
+
+                            <table border="0" width="100%" cellpadding="5">
+
+                                <tr>
+                                    <td>
+                                        <table border="1" width="100%" cellpadding="8">
+                                            <tr>
+                                                <td>
+                                                    <h2>Start All</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table border="1" width="100%" cellpadding="8">
+                                            <tr>
+                                                <td>
+                                                    <h2>Pelabelan Data</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table border="1" width="100%" cellpadding="8">
+                                            <tr>
+                                                <td>
+                                                    <h2>Cleaning</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table border="1" width="100%" cellpadding="8">
+                                            <tr>
+                                                <td>
+                                                    <h2>Lowercasing</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table border="1" width="100%" cellpadding="8">
+                                            <tr>
+                                                <td>
+                                                    <h2>Standarizing</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table border="1" width="100%" cellpadding="8">
+                                            <tr>
+                                                <td>
+                                                    <h2>Tokenizing</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table border="1" width="100%" cellpadding="8">
+                                            <tr>
+                                                <td>
+                                                    <h2>Stopwords</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>
+                                        <table border="1" width="100%" cellpadding="8">
+                                            <tr>
+                                                <td>
+                                                    <h2>Stemming</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+
+                            </table>
+
+                        </td>
+
+                        <!-- TABLE DATA -->
+                        <td valign="top">
+
+                            <!-- TOP -->
+                            <table border="0" width="100%">
+
+                                <tr>
+
+                                    <td width="30%">
+                                        <table border="1" cellpadding="8">
+                                            <tr>
+                                                <td>
+                                                    <b>📥 Downloads</b>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+
+                                    <td>
+
+                                        <font size="5">
+                                            Jumlah data yang ditampilkan :
+                                        </font>
+
+                                        <select>
+                                            <option>5</option>
+                                            <option>10</option>
+                                            <option>20</option>
+                                            <option>40</option>
+                                            <option>100</option>
+                                        </select>
+
+                                    </td>
+
+                                </tr>
+
+                            </table>
+
+                            <br>
+
+                            <!-- TABLE -->
+                            <table border="1" width="100%" height="350" cellspacing="0">
+
+                                <tr align="center">
+                                    <th width="7%">ID</th>
+                                    <th>Review</th>
+                                    <th width="40%">Label</th>
+                                </tr>
+
+                                <tr>
+                                    <td align="center">1</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+
+                                <tr>
+                                    <td align="center">2</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+
+                                <tr>
+                                    <td align="center">3</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+
+                                <tr>
+                                    <td align="center">4</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+
+                                <tr>
+                                    <td align="center">5</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+
+                                <tr>
+                                    <td align="center">6</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+
+                                <tr>
+                                    <td align="center">7</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+
+                                <tr>
+                                    <td align="center">8</td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+
+                                <tr>
+                                    <td></td>
+                                    <td></td>
+                                    <td></td>
+                                </tr>
+
+                            </table>
+
+                        </td>
+
+                    </tr>
+
+                </table>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
